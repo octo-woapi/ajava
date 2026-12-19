@@ -17,7 +17,7 @@ ext {
     springDotenvVersion = '5.1.0'
     springSecurityVersion = '7.2.0'
     restAssuredVersion = '6.3.0'
-    wiremockStandaloneVersion = '3.13.2'
+    wiremockStandaloneVersion = '3.13.3'
     testcontainersVersion = '2.0.5'
 }
 
